@@ -7,3 +7,5 @@
 A checkers engine in at most 4,096 bytes of Python for the make.fun bounty [The strongest checkers engine in 4 KB of Python](https://make.fun/bounty/tiny-checkers-01-run-20261201) ($250 pool, deadline Dec 8, 2026 04:00 UTC).
 
 `main.py` is the whole engine: it talks to the trial env over HTTP and plays every game of the gauntlet. Python 3.13 standard library only.
+
+Local practice trials against the house ladder: ~1322 Elo (pooled 72 games).
